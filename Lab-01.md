@@ -19,5 +19,6 @@ PowerShell:
 4. ipconfig /all = displays all your network adapters settings (IP, DNS, hostname, etc...)
 
 Technical Terms:
+
 RFC1918 Networks - An IP that is assigned by and organization to a host
 DHCP (Dynamic Host Configuration Protocol) - Automates the process of configuring devices on a network
